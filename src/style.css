@@ -1,0 +1,19 @@
+body {
+  font-family: sans-serif;
+}
+
+.chart {
+  margin: auto;
+  display: block;
+  background-color: #fff;
+}
+
+#tooltip {
+  padding: 10px 14px;
+  display: inline-block;
+  position: absolute;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  background-color: #b0c4de;
+  pointer-events: none;
+}
